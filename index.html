@@ -3,15 +3,32 @@
 <html>
 <head>
     <meta charset="utf-8">
-    <title>Game Project Title Goes Here</title>
+    <title>Store Employee</title>
   
     <script type="text/javascript" src="./assetmanager.js"></script>
     <script type="text/javascript" src="./timer.js"></script>
     <script type="text/javascript" src="./gameengine.js"></script>
     <script type="text/javascript" src="./util.js"></script>
+    <script type="text/javascript" src="./animator.js"></script>
+    <script type="text/javascript" src="./storeemployee.js"></script>
     <script type="text/javascript" src="./main.js"></script>
 </head>
 <body>
-    <canvas id="gameWorld" width="1024" height="768" style="background: white; border: 1px solid black" tabindex="0" autofocus></canvas>
+    <div>
+        <canvas id="gameWorld" width="1024" height="768" stsdyle="background: white; border: 1px solid black" tabindex="0" autofocus></canvas>
+    </div>
+    <div>
+        <h1>Store Employee Animation</h1>
+        <p>A simple top-down animation for a store employee (to hopefully be used in the future for our group game). Use WASD or arrow keys to move around the screen.</p>
+        <p>Sprite template created by <a href="https://erisesra.itch.io/character-templates-pack" target="_blank">Eris Esra on itch.io</a></p>
+        <p>Base code for game engine by Chris Marriott</p>
+        <p>Art and animation implementation by Emma Szebenyi</p>
+        <h2>Future Plans</h2>
+        <p>I hope to fix the issue with the sprite scaling impacting the frames being displayed (you can sometimes
+            see a bit of another sprite peaking into the current frame when moving). Additionally, I plan to fix the
+            increased speed when moving in a diagonal direction. I also hope to implement some additional movement,
+            including jumping, idling, and interacting.
+        </p>
+    </div>
 </body>
 </html>
